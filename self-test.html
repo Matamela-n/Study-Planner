@@ -1,0 +1,365 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPlan | Self-Test</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Study<span>Plan.</span></h2>
+                <p>Your learning space</p>
+            </div>
+
+            <nav>
+                <a href="index.html">🏠 Dashboard</a>
+                <a href="modules.html">📖 My Modules</a>
+                <a href="self-test.html" class="active">☑ Self-Test</a>
+                <a href="schedule.html">📅 Schedule</a>
+                <a href="stats.html">📊 Stats</a>
+                <a href="notes.html">📝 Notes</a>
+                <a href="goals.html">🎯 Goals</a>
+                <a href="settings.html">⚙ Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Keep showing up 🌱</p>
+                <small>Every step counts.</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="page-header">
+                <div>
+                    <p class="eyebrow">PRACTICE MAKES PROGRESS</p>
+                    <h1>Self-Test Centre 🧠</h1>
+                    <p>Test your knowledge and build confidence.</p>
+                </div>
+
+               
+            </header>
+
+
+            <!-- INTRO BANNER -->
+            <section class="test-banner">
+
+                <div>
+                    <span class="banner-tag">YOUR KNOWLEDGE, YOUR PACE</span>
+                    <h2>Ready to challenge yourself?</h2>
+                    <p>
+                        Practise what you've learned, identify your weak areas
+                        and celebrate every improvement.
+                    </p>
+
+                    <a href="#quiz-library" class="test-banner-button">
+                        Explore quizzes →
+                    </a>
+                </div>
+
+                <div class="test-banner-icon">🎯</div>
+
+            </section>
+
+
+            <!-- OVERVIEW CARDS -->
+            <section class="test-overview">
+
+                <div class="test-stat-card">
+                    <span>📝</span>
+                    <div>
+                        <h3>0</h3>
+                        <p>Tests Completed</p>
+                    </div>
+                </div>
+
+                <div class="test-stat-card">
+                    <span>⭐</span>
+                    <div>
+                        <h3>0%</h3>
+                        <p>Average Score</p>
+                    </div>
+                </div>
+
+                <div class="test-stat-card">
+                    <span>🔥</span>
+                    <div>
+                        <h3>0</h3>
+                        <p>Practice Streak</p>
+                    </div>
+                </div>
+
+                <div class="test-stat-card">
+                    <span>🏆</span>
+                    <div>
+                        <h3>0</h3>
+                        <p>Achievements</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- QUIZ LIBRARY -->
+            <section class="quiz-library" id="quiz-library">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Choose your challenge</h2>
+                        <p>Select a subject and start practising.</p>
+                    </div>
+
+                    <span class="quiz-count">6 quizzes available</span>
+                </div>
+
+
+                <div class="quiz-grid">
+
+                    <!-- QUIZ 1 -->
+                    <article class="quiz-card">
+
+                        <div class="quiz-card-top">
+                            <span class="quiz-icon">💻</span>
+                            <span class="difficulty easy">Beginner</span>
+                        </div>
+
+                        <p class="quiz-category">PROGRAMMING</p>
+                        <h3>Programming Fundamentals</h3>
+                        <p>Revise variables, data types, operators and control structures.</p>
+
+                        <div class="quiz-details">
+                            <span>📝 10 Questions</span>
+                            <span>⏱ 15 min</span>
+                        </div>
+
+                        <a href="#quiz-preview" class="quiz-button">Start Quiz →</a>
+
+                    </article>
+
+
+                    <!-- QUIZ 2 -->
+                    <article class="quiz-card">
+
+                        <div class="quiz-card-top">
+                            <span class="quiz-icon">🌐</span>
+                            <span class="difficulty medium">Intermediate</span>
+                        </div>
+
+                        <p class="quiz-category">WEB DEVELOPMENT</p>
+                        <h3>HTML & CSS Basics</h3>
+                        <p>Test your understanding of HTML elements, CSS selectors and layouts.</p>
+
+                        <div class="quiz-details">
+                            <span>📝 15 Questions</span>
+                            <span>⏱ 20 min</span>
+                        </div>
+
+                        <a href="#quiz-preview" class="quiz-button">Start Quiz →</a>
+
+                    </article>
+
+
+                    <!-- QUIZ 3 -->
+                    <article class="quiz-card">
+
+                        <div class="quiz-card-top">
+                            <span class="quiz-icon">🗄️</span>
+                            <span class="difficulty easy">Beginner</span>
+                        </div>
+
+                        <p class="quiz-category">DATABASES</p>
+                        <h3>Database Fundamentals</h3>
+                        <p>Practise tables, primary keys, foreign keys and SQL concepts.</p>
+
+                        <div class="quiz-details">
+                            <span>📝 10 Questions</span>
+                            <span>⏱ 15 min</span>
+                        </div>
+
+                        <a href="#quiz-preview" class="quiz-button">Start Quiz →</a>
+
+                    </article>
+
+
+                    <!-- QUIZ 4 -->
+                    <article class="quiz-card">
+
+                        <div class="quiz-card-top">
+                            <span class="quiz-icon">🎨</span>
+                            <span class="difficulty medium">Intermediate</span>
+                        </div>
+
+                        <p class="quiz-category">HCI</p>
+                        <h3>Human Computer Interaction</h3>
+                        <p>Explore usability, accessibility and user-centred design.</p>
+
+                        <div class="quiz-details">
+                            <span>📝 15 Questions</span>
+                            <span>⏱ 20 min</span>
+                        </div>
+
+                        <a href="#quiz-preview" class="quiz-button">Start Quiz →</a>
+
+                    </article>
+
+
+                    <!-- QUIZ 5 -->
+                    <article class="quiz-card">
+
+                        <div class="quiz-card-top">
+                            <span class="quiz-icon">📊</span>
+                            <span class="difficulty hard">Advanced</span>
+                        </div>
+
+                        <p class="quiz-category">SYSTEMS ANALYSIS</p>
+                        <h3>Systems Analysis & Design</h3>
+                        <p>Challenge yourself with systems development and modelling concepts.</p>
+
+                        <div class="quiz-details">
+                            <span>📝 20 Questions</span>
+                            <span>⏱ 30 min</span>
+                        </div>
+
+                        <a href="#quiz-preview" class="quiz-button">Start Quiz →</a>
+
+                    </article>
+
+
+                    <!-- QUIZ 6 -->
+                    <article class="quiz-card">
+
+                        <div class="quiz-card-top">
+                            <span class="quiz-icon">🧪</span>
+                            <span class="difficulty medium">Intermediate</span>
+                        </div>
+
+                        <p class="quiz-category">SOFTWARE TESTING</p>
+                        <h3>Software Quality & Testing</h3>
+                        <p>Review testing principles, test cases and software quality.</p>
+
+                        <div class="quiz-details">
+                            <span>📝 15 Questions</span>
+                            <span>⏱ 20 min</span>
+                        </div>
+
+                        <a href="#quiz-preview" class="quiz-button">Start Quiz →</a>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUIZ PREVIEW -->
+            <section class="quiz-preview" id="quiz-preview">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Quick practice</h2>
+                        <p>Warm up with a sample question.</p>
+                    </div>
+
+                    <span class="preview-label">SAMPLE QUESTION</span>
+                </div>
+
+                <div class="question-card">
+
+                    <div class="question-progress">
+                        <span>Question 1 of 1</span>
+                        <span>Programming</span>
+                    </div>
+
+                    <div class="question-progress-bar">
+                        <div></div>
+                    </div>
+
+                    <h3>
+                        Which of the following best describes a variable
+                        in programming?
+                    </h3>
+
+                  <div class="answer-options">
+
+    <label class="answer-option">
+        <input type="radio" name="answer" value="A">
+        <span>A. A container used to store data</span>
+    </label>
+
+    <label class="answer-option">
+        <input type="radio" name="answer" value="B">
+        <span>B. A programming language</span>
+    </label>
+
+    <label class="answer-option">
+        <input type="radio" name="answer" value="C">
+        <span>C. A type of computer hardware</span>
+    </label>
+
+    <label class="answer-option">
+        <input type="radio" name="answer" value="D">
+        <span>D. A method of deleting files</span>
+    </label>
+
+</div>
+
+<button class="submit-answer" id="checkAnswer" type="button">
+    Check Answer
+</button>
+
+<p class="preview-note" id="answerFeedback" aria-live="polite">
+    Select an answer to test your knowledge.
+</p>
+
+                    </div>
+
+                    <button class="submit-answer" type="button">
+                        Check Answer
+                    </button>
+
+                    <p class="preview-note">
+                        Sample question only. Answer checking will be added later.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- STUDY TIP -->
+            <section class="test-tip">
+
+                <span>💡</span>
+
+                <div>
+                    <h3>Study tip of the day</h3>
+                    <p>
+                        Don't just memorise answers. Try to understand why
+                        an answer is correct. Understanding helps you remember
+                        information for longer.
+                    </p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

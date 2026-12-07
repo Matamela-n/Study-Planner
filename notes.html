@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPlan | My Notes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Study<span>Plan.</span></h2>
+                <p>Your learning space</p>
+            </div>
+
+            <nav>
+                <a href="index.html">🏠 Dashboard</a>
+                <a href="modules.html">📖 My Modules</a>
+                <a href="self-test.html">☑ Self-Test</a>
+                <a href="schedule.html">📅 Schedule</a>
+                <a href="stats.html">📊 Stats</a>
+                <a href="notes.html" class="active">📝 Notes</a>
+                <a href="goals.html">🎯 Goals</a>
+                <a href="settings.html">⚙ Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Keep showing up 🌱</p>
+                <small>Every step counts.</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="page-header">
+
+                <div>
+                    <p class="eyebrow">YOUR PERSONAL KNOWLEDGE SPACE</p>
+                    <h1>My Study Notes 📝</h1>
+                    <p>Capture ideas, organise information and learn smarter.</p>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-avatar">S</div>
+                    <span>Student</span>
+                </div>
+
+            </header>
+
+
+            <!-- WELCOME BANNER -->
+            <section class="notes-banner">
+
+                <div>
+                    <span class="notes-tag">THINK IT. WRITE IT. REMEMBER IT.</span>
+
+                    <h2>Your ideas deserve a space.</h2>
+
+                    <p>
+                        Keep all your learning material in one place.
+                        Organise your thoughts and make revision easier.
+                    </p>
+
+                    <a href="#note-editor" class="notes-banner-button">
+                        Write a note →
+                    </a>
+                </div>
+
+                <div class="notes-banner-icon">📓</div>
+
+            </section>
+
+
+            <!-- NOTES OVERVIEW -->
+            <section class="notes-overview">
+
+                <div class="notes-stat-card">
+                    <span>📚</span>
+                    <div>
+                        <h3>12</h3>
+                        <p>Total Notes</p>
+                    </div>
+                </div>
+
+                <div class="notes-stat-card">
+                    <span>📌</span>
+                    <div>
+                        <h3>3</h3>
+                        <p>Pinned Notes</p>
+                    </div>
+                </div>
+
+                <div class="notes-stat-card">
+                    <span>📖</span>
+                    <div>
+                        <h3>5</h3>
+                        <p>Modules Covered</p>
+                    </div>
+                </div>
+
+                <div class="notes-stat-card">
+                    <span>🕒</span>
+                    <div>
+                        <h3>Today</h3>
+                        <p>Last Updated</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- SEARCH AND FILTER -->
+            <section class="notes-toolbar">
+
+                <div class="notes-search">
+                    <span>🔍</span>
+                    <input
+                        type="search"
+                        placeholder="Search your notes..."
+                        aria-label="Search your notes">
+                </div>
+
+                <select aria-label="Filter notes by module">
+                    <option>All Modules</option>
+                    <option>Programming 2A</option>
+                    <option>Programming 2B</option>
+                    <option>Web Development</option>
+                    <option>Advanced Databases</option>
+                    <option>Human Computer Interaction</option>
+                </select>
+
+                <select aria-label="Sort notes">
+                    <option>Recently Updated</option>
+                    <option>Oldest First</option>
+                    <option>A - Z</option>
+                </select>
+
+            </section>
+
+
+            <!-- PINNED NOTES -->
+            <section class="notes-section">
+
+                <div class="notes-section-heading">
+
+                    <div>
+                        <h2>📌 Pinned Notes</h2>
+                        <p>Your most important study material.</p>
+                    </div>
+
+                    <span class="notes-count">3 pinned</span>
+
+                </div>
+
+
+                <div class="notes-grid">
+
+                    <article class="note-card note-blue">
+
+                        <div class="note-card-top">
+                            <span class="note-type">💻 PROGRAMMING</span>
+                            <span class="pin-icon">📌</span>
+                        </div>
+
+                        <h3>Programming Fundamentals</h3>
+
+                        <p>
+                            Variables, data types, operators and control
+                            structures. Important concepts for revision.
+                        </p>
+
+                        <div class="note-card-footer">
+                            <span>Updated today</span>
+                            <a href="#note-editor">Open note →</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="note-card note-plum">
+
+                        <div class="note-card-top">
+                            <span class="note-type">🗄️ DATABASES</span>
+                            <span class="pin-icon">📌</span>
+                        </div>
+
+                        <h3>SQL Quick Reference</h3>
+
+                        <p>
+                            Common SQL commands, SELECT statements,
+                            filtering records and joining tables.
+                        </p>
+
+                        <div class="note-card-footer">
+                            <span>Updated yesterday</span>
+                            <a href="#note-editor">Open note →</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="note-card note-slime">
+
+                        <div class="note-card-top">
+                            <span class="note-type">🌐 WEB DEVELOPMENT</span>
+                            <span class="pin-icon">📌</span>
+                        </div>
+
+                        <h3>HTML & CSS Cheat Sheet</h3>
+
+                        <p>
+                            HTML structure, semantic elements,
+                            CSS selectors and layout properties.
+                        </p>
+
+                        <div class="note-card-footer">
+                            <span>Updated 2 days ago</span>
+                            <a href="#note-editor">Open note →</a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- ALL NOTES -->
+            <section class="notes-section">
+
+                <div class="notes-section-heading">
+
+                    <div>
+                        <h2>All Notes</h2>
+                        <p>Browse your study material by module.</p>
+                    </div>
+
+                    <span class="notes-count">12 notes</span>
+
+                </div>
+
+
+                <div class="notes-grid">
+
+                    <article class="note-card note-white">
+
+                        <div class="note-card-top">
+                            <span class="note-type">💻 PROGRAMMING 2A</span>
+                            <span>📄</span>
+                        </div>
+
+                        <h3>Object-Oriented Programming</h3>
+
+                        <p>
+                            Classes, objects, inheritance, encapsulation
+                            and polymorphism.
+                        </p>
+
+                        <div class="note-card-footer">
+                            <span>Updated 3 days ago</span>
+                            <a href="#note-editor">Open note →</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="note-card note-white">
+
+                        <div class="note-card-top">
+                            <span class="note-type">🎨 HUMAN COMPUTER INTERACTION</span>
+                            <span>📄</span>
+                        </div>
+
+                        <h3>Usability Principles</h3>
+
+                        <p>
+                            Learn about usability, accessibility,
+                            user experience and interface design.
+                        </p>
+
+                        <div class="note-card-footer">
+                            <span>Updated 4 days ago</span>
+                            <a href="#note-editor">Open note →</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="note-card note-white">
+
+                        <div class="note-card-top">
+                            <span class="note-type">🌐 WEB DEVELOPMENT</span>
+                            <span>📄</span>
+                        </div>
+
+                        <h3>CSS Flexbox & Grid</h3>
+
+                        <p>
+                            Understanding responsive layouts,
+                            alignment and spacing.
+                        </p>
+
+                        <div class="note-card-footer">
+                            <span>Updated 5 days ago</span>
+                            <a href="#note-editor">Open note →</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="note-card note-white">
+
+                        <div class="note-card-top">
+                            <span class="note-type">🗄️ DATABASES</span>
+                            <span>📄</span>
+                        </div>
+
+                        <h3>Database Relationships</h3>
+
+                        <p>
+                            One-to-one, one-to-many and
+                            many-to-many relationships.
+                        </p>
+
+                        <div class="note-card-footer">
+                            <span>Updated 1 week ago</span>
+                            <a href="#note-editor">Open note →</a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- NOTE EDITOR -->
+            <section class="note-editor-section" id="note-editor">
+
+                <div class="notes-section-heading">
+
+                    <div>
+                        <h2>Quick Note Editor ✍️</h2>
+                        <p>Start writing down your thoughts.</p>
+                    </div>
+
+                    <span class="editor-label">NEW NOTE</span>
+
+                </div>
+
+
+                <div class="note-editor">
+
+                    <div class="editor-toolbar">
+
+                        <input
+                            type="text"
+                            placeholder="Give your note a title..."
+                            aria-label="Note title">
+
+                        <select aria-label="Choose a module">
+                            <option>Select a module</option>
+                            <option>Programming 2A</option>
+                            <option>Programming 2B</option>
+                            <option>Web Development</option>
+                            <option>Advanced Databases</option>
+                            <option>Human Computer Interaction</option>
+                        </select>
+
+                    </div>
+
+
+                    <textarea
+                        placeholder="Start writing your notes here...&#10;&#10;You can add definitions, examples, important concepts and revision questions."
+                        aria-label="Write your note"></textarea>
+
+
+                    <div class="editor-footer">
+
+                        <span>📝 Your learning journey starts with one note.</span>
+
+                        <button type="button" class="save-note-button">
+                            Save Note →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- STUDY TIP -->
+            <section class="notes-tip">
+
+                <span>💡</span>
+
+                <div>
+                    <h3>Make your notes work for you.</h3>
+
+                    <p>
+                        Try summarising difficult concepts in your own words.
+                        Use short explanations and examples to make revision
+                        easier.
+                    </p>
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>

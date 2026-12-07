@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPlan | Schedule</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Study<span>Plan.</span></h2>
+                <p>Your learning space</p>
+            </div>
+
+            <nav>
+                <a href="index.html">🏠 Dashboard</a>
+                <a href="modules.html">📖 My Modules</a>
+                <a href="self-test.html">☑ Self-Test</a>
+                <a href="schedule.html" class="active">📅 Schedule</a>
+                <a href="stats.html">📊 Stats</a>
+                <a href="notes.html">📝 Notes</a>
+                <a href="goals.html">🎯 Goals</a>
+                <a href="settings.html">⚙ Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Keep showing up 🌱</p>
+                <small>Every step counts.</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="page-header">
+
+                <div>
+                    <p class="eyebrow">PLAN WITH PURPOSE</p>
+                    <h1>My Schedule 📅</h1>
+                    <p>Organise your time. Make room for progress.</p>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-avatar">S</div>
+                    <span>Student</span>
+                </div>
+
+            </header>
+
+
+            <!-- WELCOME BANNER -->
+            <section class="schedule-banner">
+
+                <div>
+                    <span class="schedule-tag">YOUR TIME, YOUR GOALS</span>
+                    <h2>A little planning goes a long way.</h2>
+                    <p>
+                        Stay on top of your classes, study sessions and
+                        upcoming assessments.
+                    </p>
+                </div>
+
+                <div class="schedule-banner-icon">🗓️</div>
+
+            </section>
+
+
+            <!-- SUMMARY CARDS -->
+            <section class="schedule-overview">
+
+                <div class="schedule-stat">
+                    <span>📚</span>
+                    <div>
+                        <h3>0</h3>
+                        <p>Study Sessions</p>
+                    </div>
+                </div>
+
+                <div class="schedule-stat">
+                    <span>⏳</span>
+                    <div>
+                        <h3>0 hrs</h3>
+                        <p>Planned Study Time</p>
+                    </div>
+                </div>
+
+                <div class="schedule-stat">
+                    <span>📝</span>
+                    <div>
+                        <h3>0</h3>
+                        <p>Upcoming Deadlines</p>
+                    </div>
+                </div>
+
+                <div class="schedule-stat">
+                    <span>✅</span>
+                    <div>
+                        <h3>0</h3>
+                        <p>Completed Tasks</p>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- WEEKLY CALENDAR -->
+            <section class="weekly-calendar">
+
+                <div class="schedule-section-heading">
+
+                    <div>
+                        <h2>Weekly Planner</h2>
+                        <p>Your study week at a glance.</p>
+                    </div>
+
+                    <span class="week-label">SAMPLE WEEK</span>
+
+                </div>
+
+
+                <div class="calendar-grid">
+
+                    <!-- MONDAY -->
+                    <div class="calendar-day">
+
+                        <div class="day-heading">
+                            <span>MON</span>
+                            <strong>08</strong>
+                        </div>
+
+                        <div class="calendar-event blue-event">
+                            <strong>Programming</strong>
+                            <small>09:00 - 10:30</small>
+                        </div>
+
+                        <div class="calendar-event plum-event">
+                            <strong>Revision</strong>
+                            <small>14:00 - 15:00</small>
+                        </div>
+
+                    </div>
+
+
+                    <!-- TUESDAY -->
+                    <div class="calendar-day">
+
+                        <div class="day-heading">
+                            <span>TUE</span>
+                            <strong>09</strong>
+                        </div>
+
+                        <div class="calendar-event slime-event">
+                            <strong>Web Dev</strong>
+                            <small>10:00 - 11:30</small>
+                        </div>
+
+                    </div>
+
+
+                    <!-- WEDNESDAY -->
+                    <div class="calendar-day">
+
+                        <div class="day-heading today">
+                            <span>WED</span>
+                            <strong>10</strong>
+                        </div>
+
+                        <div class="calendar-event blue-event">
+                            <strong>Databases</strong>
+                            <small>09:00 - 10:30</small>
+                        </div>
+
+                        <div class="calendar-event plum-event">
+                            <strong>Self-Test</strong>
+                            <small>15:00 - 16:00</small>
+                        </div>
+
+                    </div>
+
+
+                    <!-- THURSDAY -->
+                    <div class="calendar-day">
+
+                        <div class="day-heading">
+                            <span>THU</span>
+                            <strong>11</strong>
+                        </div>
+
+                        <div class="calendar-event slime-event">
+                            <strong>HCI</strong>
+                            <small>11:00 - 12:00</small>
+                        </div>
+
+                    </div>
+
+
+                    <!-- FRIDAY -->
+                    <div class="calendar-day">
+
+                        <div class="day-heading">
+                            <span>FRI</span>
+                            <strong>12</strong>
+                        </div>
+
+                        <div class="calendar-event blue-event">
+                            <strong>Programming</strong>
+                            <small>09:00 - 10:30</small>
+                        </div>
+
+                        <div class="calendar-event plum-event">
+                            <strong>Weekly Review</strong>
+                            <small>14:00 - 15:00</small>
+                        </div>
+
+                    </div>
+
+
+                    <!-- SATURDAY -->
+                    <div class="calendar-day">
+
+                        <div class="day-heading">
+                            <span>SAT</span>
+                            <strong>13</strong>
+                        </div>
+
+                        <div class="calendar-empty">
+                            Rest & recharge 🌱
+                        </div>
+
+                    </div>
+
+
+                    <!-- SUNDAY -->
+                    <div class="calendar-day">
+
+                        <div class="day-heading">
+                            <span>SUN</span>
+                            <strong>14</strong>
+                        </div>
+
+                        <div class="calendar-empty">
+                            Prepare for the week
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="calendar-legend">
+                    <span><i class="legend-blue"></i> Study session</span>
+                    <span><i class="legend-plum"></i> Revision</span>
+                    <span><i class="legend-slime"></i> Personal study</span>
+                </div>
+
+            </section>
+
+
+            <!-- LOWER SECTION -->
+            <section class="schedule-bottom">
+
+
+                <!-- TODAY'S TIMETABLE -->
+                <div class="daily-agenda">
+
+                    <div class="schedule-section-heading">
+                        <div>
+                            <h2>Daily Agenda</h2>
+                            <p>Your planned activities.</p>
+                        </div>
+                    </div>
+
+
+                    <div class="agenda-item">
+                        <div class="agenda-time">09:00</div>
+                        <div class="agenda-line blue-line"></div>
+                        <div class="agenda-content">
+                            <h3>Programming Study Session</h3>
+                            <p>Practise programming concepts</p>
+                            <span>90 minutes</span>
+                        </div>
+                    </div>
+
+
+                    <div class="agenda-item">
+                        <div class="agenda-time">11:00</div>
+                        <div class="agenda-line slime-line"></div>
+                        <div class="agenda-content">
+                            <h3>Break & Recharge</h3>
+                            <p>Take some time away from studying</p>
+                            <span>30 minutes</span>
+                        </div>
+                    </div>
+
+
+                    <div class="agenda-item">
+                        <div class="agenda-time">14:00</div>
+                        <div class="agenda-line plum-line"></div>
+                        <div class="agenda-content">
+                            <h3>Revision & Practice</h3>
+                            <p>Review notes and complete practice questions</p>
+                            <span>60 minutes</span>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- UPCOMING DEADLINES -->
+                <div class="deadlines-card">
+
+                    <div class="schedule-section-heading">
+                        <div>
+                            <h2>Upcoming Deadlines</h2>
+                            <p>Keep your priorities in sight.</p>
+                        </div>
+
+                        <span class="deadline-icon">📌</span>
+                    </div>
+
+
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <strong>15</strong>
+                            <small>DEC</small>
+                        </div>
+
+                        <div>
+                            <h3>Programming Assignment</h3>
+                            <p>Programming 2A</p>
+                        </div>
+
+                        <span class="priority high">High</span>
+                    </div>
+
+
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <strong>18</strong>
+                            <small>DEC</small>
+                        </div>
+
+                        <div>
+                            <h3>Database Revision</h3>
+                            <p>Advanced Databases</p>
+                        </div>
+
+                        <span class="priority medium-priority">Medium</span>
+                    </div>
+
+
+                    <div class="deadline-item">
+                        <div class="deadline-date">
+                            <strong>21</strong>
+                            <small>DEC</small>
+                        </div>
+
+                        <div>
+                            <h3>Portfolio Submission</h3>
+                            <p>Web Development</p>
+                        </div>
+
+                        <span class="priority high">High</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MOTIVATION -->
+            <section class="schedule-motivation">
+
+                <span>🌱</span>
+
+                <div>
+                    <h3>Remember to take breaks!</h3>
+                    <p>
+                        A balanced schedule includes time to rest.
+                        You don't have to do everything in one day.
+                    </p>
+                </div>
+
+            </section>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>

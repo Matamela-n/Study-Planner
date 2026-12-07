@@ -1,0 +1,577 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPlan | Settings</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <h2>Study<span>Plan.</span></h2>
+                <p>Your learning space</p>
+            </div>
+
+            <nav>
+                <a href="index.html">🏠 Dashboard</a>
+                <a href="modules.html">📖 My Modules</a>
+                <a href="self-test.html">☑ Self-Test</a>
+                <a href="schedule.html">📅 Schedule</a>
+                <a href="stats.html">📊 Stats</a>
+                <a href="notes.html">📝 Notes</a>
+                <a href="goals.html">🎯 Goals</a>
+                <a href="settings.html" class="active">⚙ Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Keep showing up 🌱</p>
+                <small>Every step counts.</small>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="page-header">
+
+                <div>
+                    <p class="eyebrow">MAKE IT YOURS</p>
+                    <h1>Settings ⚙️</h1>
+                    <p>Customise your StudyPlan experience.</p>
+                </div>
+
+                <div class="profile">
+                    <div class="profile-avatar">S</div>
+                    <span>Student</span>
+                </div>
+
+            </header>
+
+
+            <!-- SETTINGS BANNER -->
+            <section class="settings-banner">
+
+                <div>
+                    <span class="settings-banner-label">
+                        YOUR PERSONAL LEARNING SPACE
+                    </span>
+
+                    <h2>A space that works for you. 💜</h2>
+
+                    <p>
+                        Personalise your preferences, organise your
+                        learning environment and make StudyPlan yours.
+                    </p>
+                </div>
+
+                <div class="settings-banner-icon">⚙️</div>
+
+            </section>
+
+
+            <!-- SETTINGS LAYOUT -->
+            <div class="settings-layout">
+
+
+                <!-- SETTINGS NAVIGATION -->
+                <aside class="settings-menu">
+
+                    <h3>ACCOUNT SETTINGS</h3>
+
+                    <a href="#profile-settings" class="settings-menu-active">
+                        <span>👤</span>
+                        My Profile
+                    </a>
+
+                    <a href="#study-settings">
+                        <span>📚</span>
+                        Study Preferences
+                    </a>
+
+                    <a href="#appearance-settings">
+                        <span>🎨</span>
+                        Appearance
+                    </a>
+
+                    <a href="#notification-settings">
+                        <span>🔔</span>
+                        Notifications
+                    </a>
+
+                    <a href="#privacy-settings">
+                        <span>🔒</span>
+                        Privacy & Security
+                    </a>
+
+                    <a href="#support-settings">
+                        <span>💬</span>
+                        Help & Support
+                    </a>
+
+                </aside>
+
+
+                <!-- SETTINGS CONTENT -->
+                <div class="settings-content">
+
+
+                    <!-- PROFILE SETTINGS -->
+                    <section class="settings-panel" id="profile-settings">
+
+                        <div class="settings-panel-heading">
+                            <div>
+                                <h2>My Profile 👤</h2>
+                                <p>Manage your personal information.</p>
+                            </div>
+
+                            <span class="settings-section-icon">👤</span>
+                        </div>
+
+
+                        <div class="profile-edit">
+
+                            <div class="profile-large-avatar">
+                                S
+                            </div>
+
+                            <div>
+                                <h3>Student</h3>
+                                <p>Software Development Student</p>
+
+                                <button type="button" class="secondary-settings-button">
+                                    Change Photo
+                                </button>
+                            </div>
+
+                        </div>
+
+
+                        <div class="settings-form-grid">
+
+                            <div class="settings-field">
+                                <label for="firstName">First Name</label>
+
+                                <input
+                                    type="text"
+                                    id="firstName"
+                                    value="Student">
+                            </div>
+
+
+                            <div class="settings-field">
+                                <label for="lastName">Last Name</label>
+
+                                <input
+                                    type="text"
+                                    id="lastName"
+                                    placeholder="Enter your surname">
+                            </div>
+
+
+                            <div class="settings-field">
+                                <label for="email">Email Address</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    placeholder="student@example.com">
+                            </div>
+
+
+                            <div class="settings-field">
+                                <label for="course">Course of Study</label>
+
+                                <input
+                                    type="text"
+                                    id="course"
+                                    value="Diploma in IT - Software Development">
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="primary-settings-button">
+                            Save Changes
+                        </button>
+
+                    </section>
+
+
+                    <!-- STUDY PREFERENCES -->
+                    <section class="settings-panel" id="study-settings">
+
+                        <div class="settings-panel-heading">
+                            <div>
+                                <h2>Study Preferences 📚</h2>
+                                <p>Set up your ideal learning routine.</p>
+                            </div>
+
+                            <span class="settings-section-icon">📚</span>
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="studyGoal">
+                                Daily Study Goal
+                            </label>
+
+                            <select id="studyGoal">
+                                <option>1 hour</option>
+                                <option selected>2 hours</option>
+                                <option>3 hours</option>
+                                <option>4 hours</option>
+                                <option>5 hours or more</option>
+                            </select>
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="studySession">
+                                Preferred Study Session
+                            </label>
+
+                            <select id="studySession">
+                                <option>Morning</option>
+                                <option selected>Afternoon</option>
+                                <option>Evening</option>
+                                <option>Late Night</option>
+                            </select>
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="breakDuration">
+                                Break Duration
+                            </label>
+
+                            <select id="breakDuration">
+                                <option>5 minutes</option>
+                                <option selected>10 minutes</option>
+                                <option>15 minutes</option>
+                                <option>20 minutes</option>
+                            </select>
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="timerDuration">
+                                Focus Session Duration
+                            </label>
+
+                            <select id="timerDuration">
+                                <option>15 minutes</option>
+                                <option selected>25 minutes</option>
+                                <option>30 minutes</option>
+                                <option>45 minutes</option>
+                                <option>60 minutes</option>
+                            </select>
+                        </div>
+
+
+                        <button type="button" class="primary-settings-button">
+                            Save Preferences
+                        </button>
+
+                    </section>
+
+
+                    <!-- APPEARANCE -->
+                    <section class="settings-panel" id="appearance-settings">
+
+                        <div class="settings-panel-heading">
+                            <div>
+                                <h2>Appearance 🎨</h2>
+                                <p>Choose how your StudyPlan workspace looks.</p>
+                            </div>
+
+                            <span class="settings-section-icon">🎨</span>
+                        </div>
+
+
+                        <div class="appearance-option">
+
+                            <div>
+                                <h3>Colour Theme</h3>
+                                <p>Your current theme is Citrus.</p>
+                            </div>
+
+                            <span class="current-theme">CITRUS</span>
+
+                        </div>
+
+
+                        <div class="theme-options">
+
+                            <div class="theme-card selected-theme">
+                                <div class="theme-preview citrus-preview">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <h4>Citrus</h4>
+                                <small>Current theme</small>
+                            </div>
+
+
+                            <div class="theme-card">
+                                <div class="theme-preview ocean-preview">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <h4>Ocean</h4>
+                                <small>Coming soon</small>
+                            </div>
+
+
+                            <div class="theme-card">
+                                <div class="theme-preview lavender-preview">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <h4>Lavender</h4>
+                                <small>Coming soon</small>
+                            </div>
+
+                        </div>
+
+
+                        <div class="appearance-option">
+
+                            <div>
+                                <h3>Display Mode</h3>
+                                <p>Choose your preferred display.</p>
+                            </div>
+
+                            <span class="current-theme">LIGHT MODE</span>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- NOTIFICATIONS -->
+                    <section class="settings-panel" id="notification-settings">
+
+                        <div class="settings-panel-heading">
+                            <div>
+                                <h2>Notifications 🔔</h2>
+                                <p>Choose which reminders you would like to receive.</p>
+                            </div>
+
+                            <span class="settings-section-icon">🔔</span>
+                        </div>
+
+
+                        <div class="notification-option">
+
+                            <div>
+                                <h3>Study Reminders</h3>
+                                <p>Get reminded when it's time to study.</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+
+                        </div>
+
+
+                        <div class="notification-option">
+
+                            <div>
+                                <h3>Upcoming Deadlines</h3>
+                                <p>Receive reminders about approaching assessments.</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+
+                        </div>
+
+
+                        <div class="notification-option">
+
+                            <div>
+                                <h3>Goal Achievements</h3>
+                                <p>Celebrate when you complete a learning goal.</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+
+                        </div>
+
+
+                        <div class="notification-option">
+
+                            <div>
+                                <h3>Weekly Progress Summary</h3>
+                                <p>Receive a summary of your weekly study activity.</p>
+                            </div>
+
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- PRIVACY AND SECURITY -->
+                    <section class="settings-panel" id="privacy-settings">
+
+                        <div class="settings-panel-heading">
+                            <div>
+                                <h2>Privacy & Security 🔒</h2>
+                                <p>Manage your account security.</p>
+                            </div>
+
+                            <span class="settings-section-icon">🔒</span>
+                        </div>
+
+
+                        <div class="security-option">
+
+                            <div>
+                                <h3>Password</h3>
+                                <p>Keep your account secure with a strong password.</p>
+                            </div>
+
+                            <button type="button" class="secondary-settings-button">
+                                Change Password
+                            </button>
+
+                        </div>
+
+
+                        <div class="security-option">
+
+                            <div>
+                                <h3>Account Visibility</h3>
+                                <p>Your study information is private by default.</p>
+                            </div>
+
+                            <span class="privacy-status">PRIVATE</span>
+
+                        </div>
+
+
+                        <div class="security-option">
+
+                            <div>
+                                <h3>Data & Progress</h3>
+                                <p>Manage your saved study information.</p>
+                            </div>
+
+                            <button type="button" class="secondary-settings-button">
+                                Manage Data
+                            </button>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- HELP AND SUPPORT -->
+                    <section class="settings-panel" id="support-settings">
+
+                        <div class="settings-panel-heading">
+                            <div>
+                                <h2>Help & Support 💬</h2>
+                                <p>Need assistance? We're here to help.</p>
+                            </div>
+
+                            <span class="settings-section-icon">💬</span>
+                        </div>
+
+
+                        <a href="#" class="support-link">
+                            <div>
+                                <h3>❓ Frequently Asked Questions</h3>
+                                <p>Find answers to common questions.</p>
+                            </div>
+
+                            <span>→</span>
+                        </a>
+
+
+                        <a href="#" class="support-link">
+                            <div>
+                                <h3>📖 User Guide</h3>
+                                <p>Learn how to use StudyPlan.</p>
+                            </div>
+
+                            <span>→</span>
+                        </a>
+
+
+                        <a href="#" class="support-link">
+                            <div>
+                                <h3>✉️ Contact Support</h3>
+                                <p>Get help with your StudyPlan experience.</p>
+                            </div>
+
+                            <span>→</span>
+                        </a>
+
+                    </section>
+
+
+                    <!-- ACCOUNT ACTION -->
+                    <section class="account-action-panel">
+
+                        <div>
+                            <h3>Sign Out</h3>
+                            <p>Finished studying? Remember to take a break!</p>
+                        </div>
+
+                        <button type="button" class="sign-out-button">
+                            Sign Out
+                        </button>
+
+                    </section>
+
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="settings-footer">
+                <p>StudyPlan. | Budget Better, Stress Less. 🌱</p>
+                <small>Made for students, by students.</small>
+            </footer>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>

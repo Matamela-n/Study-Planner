@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPlan | Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- DASHBOARD CONTAINER -->
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">🎓 StudyPlan</h2>
+
+            <nav>
+                <a href="index.html" class="active">🏠 Dashboard</a>
+                <a href="modules.html">📖 My Modules</a>
+                <a href="self-test.html">☑ Self-Test</a>
+                <a href="schedule.html">📅 Schedule</a>
+                <a href="stats.html">📊 Stats</a>
+                <a href="notes.html">📝 Notes</a>
+                <a href="goals.html">🎯 Goals</a>
+                <a href="settings.html">⚙ Settings</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+            <header class="topbar">
+
+                <div>
+                    <h1>Welcome back, Student!</h1>
+                    <p>Let's crush it this week.</p>
+                </div>
+
+                <div class="profile">
+                    <span class="notification">🔔</span>
+                    <span class="avatar">S</span>
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD OVERVIEW -->
+            <section class="overview">
+
+                <h2>Study Overview</h2>
+
+                <div class="overview-grid">
+
+                    <div class="overview-card">
+                        <span>📚</span>
+                        <h3>10</h3>
+                        <p>Total Modules</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <span>✅</span>
+                        <h3>0</h3>
+                        <p>Tasks Completed</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <span>⏱️</span>
+                        <h3>0 hrs</h3>
+                        <p>Study Hours</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <span>📅</span>
+                        <h3>0</h3>
+                        <p>Upcoming Tasks</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MY MODULES PREVIEW -->
+            <section class="card subjects">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>My Modules</h2>
+                        <p>Keep track of your learning progress.</p>
+                    </div>
+
+                    <a href="modules.html">View all →</a>
+
+                </div>
+
+
+                <div class="subject-list">
+
+                    <div class="subject">
+
+                        <span class="subject-icon">💻</span>
+
+                        <div class="subject-info">
+                            <h3>Programming 2A</h3>
+                            <p>Programming and problem solving</p>
+                            <progress value="25" max="100"></progress>
+                        </div>
+
+                        <span>25%</span>
+
+                    </div>
+
+
+                    <div class="subject">
+
+                        <span class="subject-icon">⌨️</span>
+
+                        <div class="subject-info">
+                            <h3>Programming 2B</h3>
+                            <p>Advanced programming concepts</p>
+                            <progress value="67" max="100"></progress>
+                        </div>
+
+                        <span>67%</span>
+
+                    </div>
+
+
+                    <div class="subject">
+
+                        <span class="subject-icon">🌐</span>
+
+                        <div class="subject-info">
+                            <h3>Web Development</h3>
+                            <p>HTML, CSS and JavaScript</p>
+                            <progress value="55" max="100"></progress>
+                        </div>
+
+                        <span>55%</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACCESS -->
+            <section class="quick-access">
+
+                <h2>Quick Access</h2>
+
+                <div class="quick-grid">
+
+                    <a href="self-test.html" class="quick-card">
+                        <span>☑</span>
+                        <h3>Take a Self-Test</h3>
+                        <p>Test what you have learned.</p>
+                    </a>
+
+                    <a href="schedule.html" class="quick-card">
+                        <span>📅</span>
+                        <h3>Study Schedule</h3>
+                        <p>Plan your study sessions.</p>
+                    </a>
+
+                    <a href="notes.html" class="quick-card">
+                        <span>📝</span>
+                        <h3>My Notes</h3>
+                        <p>Review your study notes.</p>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

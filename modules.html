@@ -1,0 +1,598 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPlan | My Modules</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h2 class="logo">🎓 StudyPlan</h2>
+
+            <nav>
+                <a href="index.html">🏠 Dashboard</a>
+                <a href="modules.html" class="active">📖 My Modules</a>
+                <a href="self-test.html">☑ Self-Test</a>
+                <a href="schedule.html">📅 Schedule</a>
+                <a href="stats.html">📊 Stats</a>
+                <a href="notes.html">📝 Notes</a>
+                <a href="goals.html">🎯 Goals</a>
+                <a href="settings.html">⚙ Settings</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- HEADER -->
+            <header class="topbar">
+
+                <div>
+                    <h1>My Learning Hub ✨</h1>
+                    <p>Every study session brings you closer to your goals.</p>
+                </div>
+
+                <div class="profile">
+                    <span class="notification">🔔</span>
+                    <span class="avatar">S</span>
+                </div>
+
+            </header>
+
+
+            <!-- GAMIFICATION BANNER -->
+            <section class="welcome-banner">
+
+                <div>
+                    <span class="banner-label">YOUR LEARNING JOURNEY</span>
+
+                    <h2>Keep growing, Student! 🌱</h2>
+
+                    <p>
+                        Small steps every day lead to big achievements.
+                        Keep showing up for yourself!
+                    </p>
+
+                    <div class="streak">
+                        🔥 Your study journey starts here!
+                    </div>
+                </div>
+
+                <div class="banner-icon">🏆</div>
+
+            </section>
+
+
+            <!-- MODULE STATISTICS -->
+            <section class="overview">
+
+                <h2>Your Achievements</h2>
+
+                <div class="overview-grid">
+
+                    <div class="overview-card">
+                        <span>📚</span>
+                        <h3>10</h3>
+                        <p>Total Modules</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <span>🚀</span>
+                        <h3>2</h3>
+                        <p>In Progress</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <span>🏅</span>
+                        <h3>0</h3>
+                        <p>Completed</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <span>⭐</span>
+                        <h3>0 XP</h3>
+                        <p>Experience Points</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MODULE SEARCH AND FILTERS -->
+            <section class="module-controls">
+
+                <div class="module-search">
+                    <span>🔍</span>
+
+                    <input
+                        type="search"
+                        id="moduleSearch"
+                        placeholder="Search your modules..."
+                        aria-label="Search modules"
+                    >
+                </div>
+
+                <select id="moduleFilter" aria-label="Filter modules">
+                    <option value="all">All Modules</option>
+                    <option value="progress">In Progress</option>
+                    <option value="not-started">Not Started</option>
+                    <option value="completed">Completed</option>
+                </select>
+
+            </section>
+
+
+            <!-- MODULE CARDS -->
+            <section class="modules-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>My Modules 📖</h2>
+                        <p>Choose a module and keep building your knowledge.</p>
+                    </div>
+
+                    <span class="module-count" id="moduleCount">
+                        10 Modules
+                    </span>
+                </div>
+
+
+                <div class="module-grid" id="moduleGrid">
+
+
+                    <!-- PROGRAMMING 2A -->
+                    <article class="module-card" data-status="progress">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">💻</span>
+                            <span class="module-status">In Progress</span>
+                        </div>
+
+                        <h3>Programming 2A</h3>
+                        <p>Programming and problem solving</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>25%</strong>
+                        </div>
+
+                        <progress value="25" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Keep growing</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROGRAMMING 2B -->
+                    <article class="module-card" data-status="progress">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">⌨️</span>
+                            <span class="module-status">In Progress</span>
+                        </div>
+
+                        <h3>Programming 2B</h3>
+                        <p>Advanced programming concepts</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>67%</strong>
+                        </div>
+
+                        <progress value="67" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>⭐ Great progress!</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- WEB DEVELOPMENT -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">🌐</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>Web Development</h3>
+                        <p>HTML, CSS and JavaScript</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- HUMAN COMPUTER INTERACTION -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">🎨</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>Human Computer Interaction</h3>
+                        <p>User interface and user experience</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- ADVANCED DATABASES -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">🗄️</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>Advanced Databases</h3>
+                        <p>Database development and management</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SYSTEM ANALYSIS -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">🔍</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>System Analysis and Design</h3>
+                        <p>Software systems and requirements</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- SOFTWARE QUALITY -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">🧪</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>Software Quality and Testing</h3>
+                        <p>Software testing and quality assurance</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- PROJECT MANAGEMENT -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">📊</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>IT Project Management</h3>
+                        <p>Planning and managing IT projects</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- APPLIED PROGRAMMING -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">🐍</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>Applied Programming</h3>
+                        <p>Practical software development</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- OPEN SOURCE CODING -->
+                    <article class="module-card" data-status="not-started">
+
+                        <div class="module-card-top">
+                            <span class="module-emoji">📂</span>
+                            <span class="module-status">Not Started</span>
+                        </div>
+
+                        <h3>Open Source Coding</h3>
+                        <p>Open-source software development</p>
+
+                        <div class="module-progress-info">
+                            <span>Learning progress</span>
+                            <strong>0%</strong>
+                        </div>
+
+                        <progress value="0" max="100"></progress>
+
+                        <div class="module-card-footer">
+                            <span>🌱 Ready to begin?</span>
+                            <a href="#studyTimer">Study now →</a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="no-modules" id="noModules" hidden>
+                    No modules found. Try another search or filter.
+                </p>
+
+            </section>
+
+
+            <!-- LOWER DASHBOARD GRID -->
+            <section class="modules-bottom-grid">
+
+
+                <!-- UPCOMING ASSESSMENTS -->
+                <div class="card assessment-card">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Upcoming Assessments 📅</h2>
+                            <p>Keep an eye on your deadlines.</p>
+                        </div>
+                    </div>
+
+                    <div class="empty-assessment">
+                        <span>📝</span>
+                        <h3>Your deadlines will appear here</h3>
+                        <p>Add your assignments, tests and submission dates when they are confirmed.</p>
+                    </div>
+
+                </div>
+
+
+                <!-- STUDY TIMER -->
+                <div class="card timer-card" id="studyTimer">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Focus Timer ⏱️</h2>
+                            <p>Make every study minute count.</p>
+                        </div>
+                    </div>
+
+                    <label for="timerModule">Choose a module</label>
+
+                    <select id="timerModule">
+                        <option>Programming 2A</option>
+                        <option>Programming 2B</option>
+                        <option>Web Development</option>
+                        <option>Human Computer Interaction</option>
+                        <option>Advanced Databases</option>
+                        <option>System Analysis and Design</option>
+                        <option>Software Quality and Testing</option>
+                        <option>IT Project Management</option>
+                        <option>Applied Programming</option>
+                        <option>Open Source Coding</option>
+                    </select>
+
+                    <div class="timer-display" id="timerDisplay">
+                        25:00
+                    </div>
+
+                    <p class="timer-message" id="timerMessage">
+                        Time to focus! 🎯
+                    </p>
+
+                    <div class="timer-buttons">
+                        <button type="button" id="startTimer">Start</button>
+                        <button type="button" id="pauseTimer">Pause</button>
+                        <button type="button" id="resetTimer">Reset</button>
+                    </div>
+
+                </div>
+
+
+                <!-- WEEKLY STUDY ACTIVITY -->
+                <div class="card activity-card">
+
+                    <div class="section-heading">
+                        <div>
+                            <h2>Weekly Study Activity 📈</h2>
+                            <p>Your study time throughout the week.</p>
+                        </div>
+                    </div>
+
+                    <div class="activity-chart">
+
+                        <div class="activity-day">
+                            <div class="activity-bar" style="height: 25%;"></div>
+                            <span>Mon</span>
+                        </div>
+
+                        <div class="activity-day">
+                            <div class="activity-bar" style="height: 45%;"></div>
+                            <span>Tue</span>
+                        </div>
+
+                        <div class="activity-day">
+                            <div class="activity-bar" style="height: 65%;"></div>
+                            <span>Wed</span>
+                        </div>
+
+                        <div class="activity-day">
+                            <div class="activity-bar" style="height: 35%;"></div>
+                            <span>Thu</span>
+                        </div>
+
+                        <div class="activity-day">
+                            <div class="activity-bar" style="height: 85%;"></div>
+                            <span>Fri</span>
+                        </div>
+
+                        <div class="activity-day">
+                            <div class="activity-bar" style="height: 55%;"></div>
+                            <span>Sat</span>
+                        </div>
+
+                        <div class="activity-day">
+                            <div class="activity-bar" style="height: 15%;"></div>
+                            <span>Sun</span>
+                        </div>
+
+                    </div>
+
+                    <p class="activity-note">
+                        Sample activity chart – actual study hours can be connected later.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ACHIEVEMENTS -->
+            <section class="card achievement-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Your Achievement Shelf 🏆</h2>
+                        <p>Celebrate the milestones along your learning journey.</p>
+                    </div>
+                </div>
+
+                <div class="achievement-grid">
+
+                    <div class="achievement">
+                        <span>🌱</span>
+                        <h3>Getting Started</h3>
+                        <p>Begin your learning journey.</p>
+                    </div>
+
+                    <div class="achievement locked">
+                        <span>🔥</span>
+                        <h3>Study Streak</h3>
+                        <p>Study consistently for 7 days.</p>
+                        <small>Locked</small>
+                    </div>
+
+                    <div class="achievement locked">
+                        <span>⭐</span>
+                        <h3>Halfway Hero</h3>
+                        <p>Reach 50% module progress.</p>
+                        <small>Locked</small>
+                    </div>
+
+                    <div class="achievement locked">
+                        <span>🏆</span>
+                        <h3>Module Master</h3>
+                        <p>Complete a module.</p>
+                        <small>Locked</small>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
