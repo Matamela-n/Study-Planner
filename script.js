@@ -196,4 +196,65 @@ if (checkAnswerButton && answerFeedback) {
 
     });
 
+    
+
 }
+
+function Schedule() {
+
+    return (
+        <main className="main-content">
+
+            {/* PAGE HEADER */}
+            <header className="page-header">
+
+                <div>
+                    <p className="eyebrow">
+                        PLAN WITH PURPOSE
+                    </p>
+
+                    <h1>My Schedule 📅</h1>
+
+                    <p>
+                        Organise your time. Make room for progress.
+                    </p>
+                </div>
+
+                <div className="profile">
+                    <div className="profile-avatar">S</div>
+                    <span>Student</span>
+                </div>
+
+            </header>
+
+
+            {/* WELCOME BANNER */}
+            <section className="schedule-banner">
+
+                <div>
+                    <span className="schedule-tag">
+                        YOUR TIME, YOUR GOALS
+                    </span>
+
+                    <h2>
+                        A little planning goes a long way.
+                    </h2>
+
+                    <p>
+                        Stay on top of your classes, study sessions
+                        and upcoming assessments.
+                    </p>
+                </div>
+
+                <div className="schedule-banner-icon">
+                    🗓️
+                </div>
+
+            </section>
+
+        </main>
+    );
+
+}
+
+export default Schedule;
